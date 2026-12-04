@@ -1,2 +1,2 @@
-# liteblueuspsus
-A Guide to LiteBlue Login with the SSP setup for new USPS Employees in USA
+# liteblue
+Liteblue login guide for new USPS employees in USA, How to access LiteBlue portal?

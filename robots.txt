@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liteblueuspsus.github.io/liteblue/sitemap.xml
+
